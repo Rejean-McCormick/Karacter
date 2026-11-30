@@ -1,3 +1,7 @@
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
+
 # Karacter 7.4 — King Klown & Blank Universe
 
 Karacter ships with **two default universes in this order**: **King Klown** (all source-aware characters from the Kristal MEDIA and King Clown Canon packs), followed by **Blank Universe** (one minimal, editable starter profile named **John Doe**). The old `kOA`, `Kristal MEDIA`, and `Canon` universe categories are combined in the **King Klown** filter. Their source evidence and annotations remain inside the character profiles.
